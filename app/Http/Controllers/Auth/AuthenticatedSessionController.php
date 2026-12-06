@@ -26,9 +26,23 @@ class AuthenticatedSessionController extends Controller
     {
         $request->authenticate();
 
+        $wantsAdmin = $request->input('login_as') === 'admin';
+
+        if ($wantsAdmin !== $request->user()->isAdmin()) {
+            Auth::guard('web')->logout();
+
+            return back()
+                ->withErrors(['email' => $wantsAdmin
+                    ? 'This account is not an admin account.'
+                    : 'Admin accounts must log in with the Admin option.'])
+                ->onlyInput('email', 'login_as');
+        }
+
         $request->session()->regenerate();
 
-        return redirect()->intended(route('dashboard', absolute: false));
+        return $wantsAdmin
+            ? redirect()->route('admin.dashboard')
+            : redirect()->intended(route('home'));
     }
 
     /**

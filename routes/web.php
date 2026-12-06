@@ -3,10 +3,12 @@
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Admin\ProductController;
+use App\Http\Controllers\ShopController;
+use App\Http\Controllers\WishlistController;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+
+Route::get('/', [ShopController::class, 'home'])->name('home');
+Route::get('/products/{product:slug}', [ShopController::class, 'show'])->name('shop.product');
 
 Route::get('/dashboard', function () {
     return view('dashboard');
@@ -26,5 +28,8 @@ Route::middleware(['auth', 'admin'])->prefix('admin')->name('admin.')->group(fun
     Route::patch('product-images/{image}/cover', [ProductController::class, 'makeCover'])->name('products.images.cover');
     Route::delete('product-images/{image}', [ProductController::class, 'destroyImage'])->name('products.images.destroy');
 });
-
+Route::middleware('auth')->group(function () {
+    Route::get('/wishlist', [WishlistController::class, 'index'])->name('wishlist.index');
+    Route::post('/wishlist/{product}', [WishlistController::class, 'toggle'])->name('wishlist.toggle');
+});
 require __DIR__.'/auth.php';
