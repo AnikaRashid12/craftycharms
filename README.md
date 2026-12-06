@@ -59,6 +59,13 @@ Anika Rashid – [github.com/AnikaRashid12](https://github.com/AnikaRashid12)
 
 <img width="916" height="878" alt="image" src="https://github.com/user-attachments/assets/9836838c-74d4-4cf7-9d38-353385c70d1b" />
 
+<img width="1857" height="906" alt="image" src="https://github.com/user-attachments/assets/decf0b8a-cead-4dbd-b5ea-d096eb66d745" />
+
+<img width="1826" height="766" alt="image" src="https://github.com/user-attachments/assets/a5042ee9-e440-441f-9bcb-5a400afa5487" />
+
+<img width="1911" height="971" alt="image" src="https://github.com/user-attachments/assets/da2448b3-ae12-4557-beae-b7a87e1819c1" />
+
+
 ## Admin section
 
 <img width="1390" height="598" alt="Screenshot 2026-11-23 034805" src="https://github.com/user-attachments/assets/ee8205ed-5fde-4fd2-b259-f6f19b5d8ef7" />
@@ -71,4 +78,11 @@ Anika Rashid – [github.com/AnikaRashid12](https://github.com/AnikaRashid12)
 <img width="1622" height="886" alt="image" src="https://github.com/user-attachments/assets/4524d122-5a21-40d7-9ed9-7fb09a55060c" />
 
 <img width="1467" height="915" alt="image" src="https://github.com/user-attachments/assets/69cdd1b3-d410-4b8b-bacf-df5cbe4dd487" />
+
+##User Section
+
+<img width="1913" height="822" alt="image" src="https://github.com/user-attachments/assets/a15ee9e3-6a52-4946-b7d1-8e35b699576b" />
+
+<img width="1902" height="966" alt="image" src="https://github.com/user-attachments/assets/ab120713-6ee0-4c67-80ff-dbb9a938d9e0" />
+
 
