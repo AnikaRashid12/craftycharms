@@ -53,9 +53,13 @@ Anika Rashid – [github.com/AnikaRashid12](https://github.com/AnikaRashid12)
 
 ##Some sneak peeks of the website 
 
+
+
 <img width="921" height="826" alt="image" src="https://github.com/user-attachments/assets/28d15de7-182c-44ce-bc03-38e8693a9649" />
 
 <img width="916" height="878" alt="image" src="https://github.com/user-attachments/assets/9836838c-74d4-4cf7-9d38-353385c70d1b" />
+
+## Admin section
 
 <img width="1390" height="598" alt="Screenshot 2026-11-23 034805" src="https://github.com/user-attachments/assets/ee8205ed-5fde-4fd2-b259-f6f19b5d8ef7" />
 
@@ -64,4 +68,7 @@ Anika Rashid – [github.com/AnikaRashid12](https://github.com/AnikaRashid12)
 
 <img width="1915" height="906" alt="image" src="https://github.com/user-attachments/assets/53c0d4c8-bae4-4741-a117-70c9d4d99ea3" />
 
+<img width="1622" height="886" alt="image" src="https://github.com/user-attachments/assets/4524d122-5a21-40d7-9ed9-7fb09a55060c" />
+
+<img width="1467" height="915" alt="image" src="https://github.com/user-attachments/assets/69cdd1b3-d410-4b8b-bacf-df5cbe4dd487" />
 
